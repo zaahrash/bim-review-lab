@@ -1,0 +1,10 @@
+{
+  "document": "Fictional project coordination specification",
+  "revision": "A",
+  "clauses": [
+    {"id":"OFF-01", "revision":"A", "state":"active", "check":"grid_alignment", "ifc_class":"IfcColumn", "zone":"office", "tolerance_mm":10, "text":"Office columns: centreline deviation from the assigned coordination grid shall be no more than 10 mm."},
+    {"id":"ATR-01", "revision":"A", "state":"active", "check":"grid_alignment", "ifc_class":"IfcColumn", "zone":"atrium", "tolerance_mm":10, "text":"Atrium columns: centreline deviation from the assigned coordination grid shall be no more than 10 mm."},
+    {"id":"SVC-01", "revision":"A", "state":"active", "check":"grid_alignment", "ifc_class":"IfcColumn", "zone":"service", "tolerance_mm":10, "text":"Service-area columns: the centreline tolerance is 10 mm."},
+    {"id":"SVC-02", "revision":"A", "state":"active", "check":"grid_alignment", "ifc_class":"IfcColumn", "zone":"service", "tolerance_mm":20, "text":"Service-area columns: the centreline tolerance is 20 mm. No precedence over SVC-01 has been established."}
+  ]
+}

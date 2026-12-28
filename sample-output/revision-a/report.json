@@ -1,0 +1,204 @@
+{
+  "model": "model_a.ifc",
+  "spec_document": "Fictional project coordination specification",
+  "spec_revision": "A",
+  "results": [
+    {
+      "check": "grid_alignment",
+      "column": {
+        "guid": "1yjzWbEuDJExp7dTuInbC1",
+        "mark": "C01",
+        "ifc_class": "IfcColumn",
+        "zone": "office",
+        "grid": "A",
+        "actual_x_mm": 3.0
+      },
+      "expected_x_mm": 0,
+      "delta_x_mm": 3.0,
+      "clauses": [
+        {
+          "id": "OFF-01",
+          "revision": "A",
+          "state": "active",
+          "check": "grid_alignment",
+          "ifc_class": "IfcColumn",
+          "zone": "office",
+          "tolerance_mm": 10,
+          "text": "Office columns: centreline deviation from the assigned coordination grid shall be no more than 10 mm."
+        }
+      ],
+      "status": "PASS",
+      "tolerance_mm": 10,
+      "explanation": "Absolute X deviation 3 mm is within 10 mm.",
+      "proposal": null,
+      "fingerprint": "4507f29697aab9d0",
+      "revision_change": "NEW",
+      "review": "No issue in this check (not structural approval)"
+    },
+    {
+      "check": "grid_alignment",
+      "column": {
+        "guid": "0cLCp8Dr9RAPTLLWlrQ3js",
+        "mark": "C02",
+        "ifc_class": "IfcColumn",
+        "zone": "office",
+        "grid": "B",
+        "actual_x_mm": 2018.0
+      },
+      "expected_x_mm": 2000,
+      "delta_x_mm": 18.0,
+      "clauses": [
+        {
+          "id": "OFF-01",
+          "revision": "A",
+          "state": "active",
+          "check": "grid_alignment",
+          "ifc_class": "IfcColumn",
+          "zone": "office",
+          "tolerance_mm": 10,
+          "text": "Office columns: centreline deviation from the assigned coordination grid shall be no more than 10 mm."
+        }
+      ],
+      "status": "FAIL",
+      "tolerance_mm": 10,
+      "explanation": "Absolute X deviation 18 mm exceeds 10 mm.",
+      "proposal": {
+        "translation_x_mm": -18.0,
+        "note": "Geometric alignment proposal only; verify structure, connections, clashes and scope before any model edit."
+      },
+      "fingerprint": "558f0f67e0948f83",
+      "revision_change": "NEW",
+      "review": "HUMAN REVIEW REQUIRED"
+    },
+    {
+      "check": "grid_alignment",
+      "column": {
+        "guid": "12Q$ln_nXINxdjARJGyMB9",
+        "mark": "C03",
+        "ifc_class": "IfcColumn",
+        "zone": "service",
+        "grid": "C",
+        "actual_x_mm": 4014.0
+      },
+      "expected_x_mm": 4000,
+      "delta_x_mm": 14.0,
+      "clauses": [
+        {
+          "id": "SVC-01",
+          "revision": "A",
+          "state": "active",
+          "check": "grid_alignment",
+          "ifc_class": "IfcColumn",
+          "zone": "service",
+          "tolerance_mm": 10,
+          "text": "Service-area columns: the centreline tolerance is 10 mm."
+        },
+        {
+          "id": "SVC-02",
+          "revision": "A",
+          "state": "active",
+          "check": "grid_alignment",
+          "ifc_class": "IfcColumn",
+          "zone": "service",
+          "tolerance_mm": 20,
+          "text": "Service-area columns: the centreline tolerance is 20 mm. No precedence over SVC-01 has been established."
+        }
+      ],
+      "status": "ABSTAIN",
+      "tolerance_mm": null,
+      "explanation": "Active requirements specify different tolerances without established precedence. Ask an engineer to resolve the conflict.",
+      "proposal": null,
+      "fingerprint": "8e93e9653ef20eff",
+      "revision_change": "NEW",
+      "review": "HUMAN REVIEW REQUIRED"
+    },
+    {
+      "check": "grid_alignment",
+      "column": {
+        "guid": "3JaTvMOLbUUPTg3TRpBKgQ",
+        "mark": "C04",
+        "ifc_class": "IfcColumn",
+        "zone": "pilot",
+        "grid": "D",
+        "actual_x_mm": 6000.0
+      },
+      "expected_x_mm": 6000,
+      "delta_x_mm": 0.0,
+      "clauses": [],
+      "status": "ABSTAIN",
+      "tolerance_mm": null,
+      "explanation": "No active requirement for this column's zone. Ask an engineer which requirement applies.",
+      "proposal": null,
+      "fingerprint": "ab14ccf4acb12227",
+      "revision_change": "NEW",
+      "review": "HUMAN REVIEW REQUIRED"
+    },
+    {
+      "check": "grid_alignment",
+      "column": {
+        "guid": "3h$XNxvdPLzf93NUZPfOm4",
+        "mark": "C05",
+        "ifc_class": "IfcColumn",
+        "zone": "atrium",
+        "grid": "E",
+        "actual_x_mm": 8008.0
+      },
+      "expected_x_mm": 8000,
+      "delta_x_mm": 8.0,
+      "clauses": [
+        {
+          "id": "ATR-01",
+          "revision": "A",
+          "state": "active",
+          "check": "grid_alignment",
+          "ifc_class": "IfcColumn",
+          "zone": "atrium",
+          "tolerance_mm": 10,
+          "text": "Atrium columns: centreline deviation from the assigned coordination grid shall be no more than 10 mm."
+        }
+      ],
+      "status": "PASS",
+      "tolerance_mm": 10,
+      "explanation": "Absolute X deviation 8 mm is within 10 mm.",
+      "proposal": null,
+      "fingerprint": "eb40f54884769f52",
+      "revision_change": "NEW",
+      "review": "No issue in this check (not structural approval)"
+    },
+    {
+      "check": "grid_alignment",
+      "column": {
+        "guid": "2zaU0GvgfUCgWS6ylI3gPK",
+        "mark": "C06",
+        "ifc_class": "IfcColumn",
+        "zone": "office",
+        "grid": "F",
+        "actual_x_mm": 10022.0
+      },
+      "expected_x_mm": 10000,
+      "delta_x_mm": 22.0,
+      "clauses": [
+        {
+          "id": "OFF-01",
+          "revision": "A",
+          "state": "active",
+          "check": "grid_alignment",
+          "ifc_class": "IfcColumn",
+          "zone": "office",
+          "tolerance_mm": 10,
+          "text": "Office columns: centreline deviation from the assigned coordination grid shall be no more than 10 mm."
+        }
+      ],
+      "status": "FAIL",
+      "tolerance_mm": 10,
+      "explanation": "Absolute X deviation 22 mm exceeds 10 mm.",
+      "proposal": {
+        "translation_x_mm": -22.0,
+        "note": "Geometric alignment proposal only; verify structure, connections, clashes and scope before any model edit."
+      },
+      "fingerprint": "3d13323f2c68f6b8",
+      "revision_change": "NEW",
+      "review": "HUMAN REVIEW REQUIRED"
+    }
+  ]
+}

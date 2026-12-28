@@ -1,0 +1,4 @@
+{
+  "description": "Original fictional reference schedule; world-aligned X axes in mm.",
+  "axis_x_mm": {"A": 0, "B": 2000, "C": 4000, "D": 6000, "E": 8000, "F": 10000}
+}
